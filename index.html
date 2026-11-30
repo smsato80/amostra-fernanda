@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fernanda Yumi Nail Salon | Unhas e sobrancelhas em Toyohashi</title>
+<meta name="description" content="Fernanda Yumi Nail Salon em Toyohashi, Nishiguchicho: unhas e design de sobrancelhas com atendimento em português. Nota 5.0 no Google. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:oklch(0.965 0.014 70);
+  --paper-2:oklch(0.925 0.022 66);
+  --ink:oklch(0.26 0.03 50);
+  --ink-soft:oklch(0.42 0.03 52);
+  --brown:oklch(0.27 0.045 42);
+  --brown-2:oklch(0.33 0.05 44);
+  --terra:oklch(0.58 0.13 45);
+  --terra-soft:oklch(0.78 0.07 52);
+  --line:oklch(0.26 0.03 50 / 0.16);
+  --line-light:oklch(0.965 0.014 70 / 0.22);
+  --wa:oklch(0.55 0.15 150);
+  --wa-dark:oklch(0.46 0.13 150);
+  --disp:"Lora",Georgia,serif;
+  --body:"Archivo",system-ui,sans-serif;
+  --r:4px; --r-pill:999px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.hero{background:var(--brown);color:var(--paper)}
+.hero-photo{height:min(58vh,520px);overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero-body{padding:30px 0 40px;animation:rise 1.1s cubic-bezier(.22,.8,.3,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.place{font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--terra-soft);border-left:3px solid var(--terra);padding-left:10px;margin-bottom:16px}
+h1{font-family:var(--disp);font-weight:600;font-size:clamp(2.35rem,9.5vw,4.4rem);line-height:1.04;letter-spacing:-0.01em}
+.shop{font-family:var(--disp);font-style:italic;font-size:clamp(1.15rem,4.6vw,1.5rem);color:var(--terra-soft);margin-top:12px}
+.sub{margin-top:14px;max-width:34em;color:oklch(0.965 0.014 70 / 0.88);font-size:1.02rem}
+.score{display:flex;align-items:baseline;gap:10px;margin-top:22px;flex-wrap:wrap}
+.score .stars{color:var(--terra);letter-spacing:.18em;font-size:1rem}
+.score .num{font-family:var(--disp);font-size:1.9rem;font-weight:700;line-height:1}
+.score .note{font-size:.88rem;color:oklch(0.965 0.014 70 / 0.75)}
+.cta-row{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 22px;border-radius:var(--r-pill);font-weight:700;font-size:1rem;text-decoration:none;transition:transform .18s ease,background .18s ease;text-align:center}
+.btn:active{transform:translateY(1px)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa-dark);transform:translateY(-1px)}
+.btn-ghost{border:1.5px solid var(--line-light);color:var(--paper);font-weight:600}
+.btn-ghost:hover{transform:translateY(-1px)}
+.btn-ghost .tel{font-weight:400;font-size:.92rem;opacity:.85}
+section{padding:52px 0}
+.kicker{font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin-bottom:10px}
+h2{font-family:var(--disp);font-weight:600;font-size:clamp(1.75rem,6.4vw,2.6rem);line-height:1.12;letter-spacing:-0.01em}
+.lede{margin-top:10px;color:var(--ink-soft);max-width:36em}
+.svc{margin-top:30px;border-top:1px solid var(--line)}
+.svc-item{display:grid;grid-template-columns:34px 1fr;gap:6px 14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.svc-item .n{font-family:var(--disp);font-style:italic;font-size:1.3rem;color:var(--terra);line-height:1.25}
+.svc-item h3{font-family:var(--disp);font-size:1.22rem;font-weight:600;line-height:1.3}
+.svc-item p{grid-column:2;color:var(--ink-soft);font-size:.97rem;max-width:38em}
+.gallery-sec{background:var(--paper-2)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+.gal figure{border-radius:var(--r);overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1.15;transition:transform .5s cubic-bezier(.22,.8,.3,1)}
+.gal figure:hover img{transform:scale(1.03)}
+.gal .wide{grid-column:1/-1}
+.gal .wide img{aspect-ratio:16/10}
+.about-photo{border-radius:var(--r);overflow:hidden;margin-top:28px}
+.about-photo img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.about p{margin-top:16px;max-width:38em;color:var(--ink-soft)}
+.about p strong{color:var(--ink)}
+.info-list{margin-top:26px;border-top:1px solid var(--line)}
+.info-row{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:15px 0;border-bottom:1px solid var(--line)}
+.info-row dt{font-weight:700;font-size:.92rem}
+.info-row dd{color:var(--ink-soft)}
+.info-row dd strong{color:var(--ink)}
+.close{background:var(--brown);color:var(--paper)}
+.close h2{color:var(--paper)}
+.close p{margin-top:12px;color:oklch(0.965 0.014 70 / 0.85);max-width:34em}
+footer{padding:30px 0 40px;text-align:center}
+footer p{font-size:.82rem;color:var(--ink-soft);max-width:44em;margin:0 auto}
+footer p+p{margin-top:8px}
+.u-link{text-decoration:none;background-image:linear-gradient(currentColor,currentColor);background-size:0% 1.5px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .3s ease}
+.u-link:hover{background-size:100% 1.5px}
+@media (min-width:760px){
+  .cta-row{flex-direction:row}
+  .cta-row .btn{flex:1}
+  .gal{grid-template-columns:repeat(4,1fr)}
+  .gal .wide{grid-column:span 2}
+  .gal .wide img{aspect-ratio:auto;height:100%}
+  section{padding:72px 0}
+  .info-row{grid-template-columns:150px 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-photo">
+    <img src="fotos/lic-gb6gtiTZKB8.jpg" alt="Foto ilustrativa de atendimento de unhas em salão" fetchpriority="high">
+  </div>
+  <div class="wrap hero-body">
+    <p class="place">Toyohashi · Nishiguchicho</p>
+    <h1>Unhas e sobrancelhas em Toyohashi</h1>
+    <p class="shop">Fernanda Yumi Nail Salon</p>
+    <p class="sub">Um salão brasileiro em Nishiguchicho, do tamanho certo pra atender sem pressa: unha, design de sobrancelhas e cursos pra quem quer aprender a profissão.</p>
+    <div class="score">
+      <span class="stars" aria-hidden="true">★★★★★</span>
+      <span class="num">5.0</span>
+      <span class="note">no Google, com 7 avaliações, todas com nota máxima</span>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/818044451406?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20marcar%20um%20hor%C3%A1rio.">Agendar pelo WhatsApp</a>
+      <a class="btn btn-ghost" href="tel:+818044451406">Ligar <span class="tel">080-4445-1406</span></a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">Serviços</p>
+    <h2>O que ela faz</h2>
+    <p class="lede">O trabalho da Fernanda Yumi, como está nos perfis dela.</p>
+    <div class="svc">
+      <article class="svc-item">
+        <span class="n">1</span>
+        <h3>Unhas</h3>
+        <p>O carro-chefe do salão. Você chega com a ideia, ou pede uma sugestão, e sai com a unha pronta do seu jeito.</p>
+      </article>
+      <article class="svc-item">
+        <span class="n">2</span>
+        <h3>Design de sobrancelhas</h3>
+        <p>Sobrancelha desenhada pro seu rosto, no mesmo lugar onde você faz a unha. Um horário só resolve os dois.</p>
+      </article>
+      <article class="svc-item">
+        <span class="n">3</span>
+        <h3>Cursos</h3>
+        <p>A Fernanda também ensina. Quem quer aprender a trabalhar com unhas pode fazer curso com ela, direto com quem atende todo dia.</p>
+      </article>
+      <article class="svc-item">
+        <span class="n">4</span>
+        <h3>Atendimento em português</h3>
+        <p>Sem barreira de idioma pra explicar o que você quer, tirar dúvida de valor e combinar o melhor horário.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="gallery-sec">
+  <div class="wrap">
+    <p class="kicker">Clima do salão</p>
+    <h2>Pra imaginar o atendimento</h2>
+    <p class="lede">As fotos abaixo são ilustrativas, dos tipos de atendimento dela. Na página oficial, entram as fotos reais do salão.</p>
+    <div class="gal">
+      <figure><img src="fotos/lic-IYa5Dnj9qWE.jpg" alt="Foto ilustrativa de mãos com unhas pintadas" loading="lazy"></figure>
+      <figure><img src="fotos/lic-q9nfBLcMi9g.jpg" alt="Foto ilustrativa de unhas bem cuidadas com anéis" loading="lazy"></figure>
+      <figure><img src="fotos/lic-pVw3XzhdKJg.jpg" alt="Foto ilustrativa de manicure trabalhando" loading="lazy"></figure>
+      <figure><img src="fotos/lic-vyfucAJB8K0.jpg" alt="Foto ilustrativa de close de olho e sobrancelha" loading="lazy"></figure>
+      <figure class="wide"><img src="fotos/lic-dR3aoV1LUhU.jpg" alt="Foto ilustrativa de aula prática de unhas" loading="lazy"></figure>
+      <figure><img src="fotos/lic-RiZr1-ndmcY.jpg" alt="Foto ilustrativa de rosto com sobrancelha marcada" loading="lazy"></figure>
+      <figure><img src="fotos/lic-sp6wzdYJ7QQ.jpg" alt="Foto ilustrativa de vidros de esmalte coloridos" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <p class="kicker">O salão</p>
+    <h2>Pequeno, brasileiro e bem avaliado</h2>
+    <p><strong>A Fernanda Yumi Nail Salon fica em Nishiguchicho, em Toyohashi,</strong> e atende a comunidade brasileira da região. É um salão de bairro, daqueles em que quem atende é a dona, do começo ao fim.</p>
+    <p>Quem avaliou no Google deu nota máxima: 5.0 nas 7 avaliações. Além de atender, a Fernanda dá cursos de unhas, formando outras profissionais na cidade.</p>
+    <p>Os valores ela passa pelo WhatsApp, conforme o que você quer fazer. Chama lá que ela responde e já marca sua hora.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker">Onde fica</p>
+    <h2>Informações</h2>
+    <dl class="info-list">
+      <div class="info-row"><dt>Endereço</dt><dd>Aichi, Toyohashi, Nishiguchicho, Dobashi 16-6</dd></div>
+      <div class="info-row"><dt>Horário</dt><dd>Segunda a sábado, 9h às 19h</dd></div>
+      <div class="info-row"><dt>WhatsApp</dt><dd><strong>080-4445-1406</strong></dd></div>
+      <div class="info-row"><dt>Valores</dt><dd>Passados pelo WhatsApp, conforme o serviço.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <h2>Unha feita e sobrancelha no lugar, pertinho de casa.</h2>
+    <p>Chama no WhatsApp, pergunta o valor e marca sua hora com a Fernanda.</p>
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/818044451406?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20marcar%20um%20hor%C3%A1rio.">Agendar pelo WhatsApp</a>
+      <a class="btn btn-ghost" href="tel:+818044451406">Ligar <span class="tel">080-4445-1406</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Todas as fotos desta amostra são imagens ilustrativas (Unsplash). Na página oficial, serão trocadas pelas fotos reais do salão.</p>
+    <p>Esta página é uma amostra feita pela SatoTech.</p>
+  </div>
+</footer>
+
+</body>
+</html>
